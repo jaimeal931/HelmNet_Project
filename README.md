@@ -36,7 +36,7 @@ Models were compared on accuracy, recall, precision and F1 score.
 
 All four models reached 1.0 on accuracy, recall, precision and F1 on both the training and validation sets.
 
-The simple CNN was selected as the final model and evaluated on the held-out test set of 64 images.
+The simple CNN was selected as the final model because it matched the transfer-learning models with a much smaller network. On the held-out test set of 64 images it also scored 1.0 on accuracy, recall, precision and F1.
 
 ## Limitations
 
