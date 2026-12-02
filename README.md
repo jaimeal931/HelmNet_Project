@@ -15,8 +15,6 @@ On construction sites and in industrial plants, helmet compliance is usually che
 - Varied environments, lighting, angles and worker activities
 - Split 80 / 10 / 10 into training (504), validation (63) and test (64) sets, stratified by class
 
-The dataset was provided by the program and is not included in this repository.
-
 ## Approach
 
 1. **Exploration:** sample images from each class and a class balance check.
@@ -44,11 +42,15 @@ The simple CNN was selected as the final model because it matched the transfer-l
 - The dataset is small, so results could change with different images, cameras or conditions such as occlusion, distance and other headwear.
 - Before any real use, the model would need testing on a larger, independent set of images from the target sites.
 
-## How to run
+## Reading the notebook
 
-1. Open `HelmNet_Project.ipynb` in Google Colab with a GPU runtime.
-2. Provide the image array and labels file and update the two file paths in the data loading cell.
-3. Run the cells in order.
+The notebook is saved with its outputs, so the training curves, confusion matrices, sample predictions and final metrics for all four models are visible without running anything. Open `HelmNet_Project.ipynb` directly on GitHub.
+
+The image dataset was provided by the program and is not included in this repository.
+
+## Adapting it to your own images
+
+The same approach works for any two-class image problem. To retrain it, provide an array of 200 x 200 colour images and a matching file of labels, update the two file paths in the data loading cell, and run the notebook in Google Colab with a GPU runtime.
 
 ## Tech stack
 
